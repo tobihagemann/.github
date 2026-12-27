@@ -1,2 +1,3 @@
 # .github
-Default community health files for my repositories
+
+Default community health files for my repositories.
